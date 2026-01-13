@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Styling & JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Advanced Styling & JavaScript Project</h1>
+    <p>Responsive Design • Carousel • API Fetch</p>
+  </header>
+
+  <!-- Image Carousel -->
+  <section class="carousel-section">
+    <h2>Image Carousel</h2>
+    <div class="carousel">
+      <button onclick="prevImage()">❮</button>
+      <img id="carouselImage" src="https://picsum.photos/400/250?1">
+      <button onclick="nextImage()">❯</button>
+    </div>
+  </section>
+
+  <!-- API Section -->
+  <section class="api-section">
+    <h2>Random Joke Generator</h2>
+    <p id="joke">Click the button to get a joke</p>
+    <button onclick="getJoke()">Get Joke</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Advanced Web Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
